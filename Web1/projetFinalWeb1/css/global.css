@@ -1,0 +1,69 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+html{
+    background-image: url(../img/magasinGuitare.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* height: 100%; */
+}
+
+.banner{
+    height: 100px;
+     background-color: rgba(0, 0, 0, 70%);
+    background-image: url(../img/logo.jpg);
+    background-position: top left;
+    background-repeat: no-repeat;
+    background-size: 5%;
+    
+    p{
+        color: #ffcf4b;
+        font-family: "Playfair Display", serif;
+        padding-left: 100px;
+        padding-top:10px;
+    }
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    gap: 75px;
+    a{
+        text-decoration: none;
+        color: #ffcf4b;
+        min-width: 100px;
+    }
+}
+
+nav{
+    
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: italic;
+    background-color: rgba(0, 0, 0, 70%);
+    font-size: 1.4rem;
+    box-shadow: 0 5px 10px black;
+}
+
+.container{
+    box-shadow: 0 0 25px white;
+    margin: 50px;
+    display: grid;  
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;  
+}
+
+main h2{
+   font-family: "Playfair Display", serif;
+   font-weight: 600;
+   font-size: 50px;
+    height: 100px;
+    text-align: center;
+    padding-top: 100px;
+    color:white;
+}
+
