@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de tableau</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Galerie de tableau</h1>
+        <div>
+            <button onclick="document.documentElement.style.setProperty('--card-size', '200px')">200px</button>
+            <button onclick="document.documentElement.style.setProperty('--card-size', '300px')">300px</button>
+            <button onclick="document.documentElement.style.setProperty('--card-size', '400px')">400px</button>
+            <button onclick="document.documentElement.style.setProperty('--card-size', '500px')">500px</button>
+            <button onclick="document.body.classList.toggle('dark')">Basculer le thème</button>
+        </div>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Edvard Munch : Le cri</h2>
+            <div class="img-container"><img src="img/cri.jpg" alt="Le cri de Edvard Munch"></div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere dolores debitis dolorem in consequatur?</p>
+            <div class="btn-container">
+                <div><button class="btn-secondary">Cacher</button></div>
+                <div><button class="btn-primary">Acheter</button></div>
+            </div>
+        </div>
+        <div class="card">
+            <h2>L. da Vinci : La Joconde</h2>
+            <div class="img-container"><img src="img/joconde.jpg" alt="La Joconde de Leonardo da Vinci"></div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere dolores debitis dolorem in consequatur?</p>
+            <div class="btn-container">
+                <div><button class="btn-secondary">Cacher</button></div>
+                <div><button class="btn-primary">Acheter</button></div>
+            </div>
+        </div>
+        <div class="card">
+            <h2>V. Van Gogh : La Nuit étoilée</h2>
+            <div class="img-container"><img src="img/nuit.jpg" alt="La Nuit étoilée de Vincent Van Gogh"></div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere dolores debitis dolorem in consequatur?</p>
+            <div class="btn-container">
+                <div><button class="btn-secondary">Cacher</button></div>
+                <div><button class="btn-primary">Acheter</button></div>
+            </div>
+        </div>
+        <div class="card">
+            <h2>S. Dali : La Persistance de la mémoire</h2>
+            <div class="img-container"><img src="img/memoire.jpg" alt="La Persistance de la mémoire de Salvador Dali"></div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere dolores debitis dolorem in consequatur?</p>
+            <div class="btn-container">
+                <div><button class="btn-secondary">Cacher</button></div>
+                <div><button class="btn-primary">Acheter</button></div>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Gustav Klimt : Le Baiser</h2>
+            <div class="img-container"><img src="img/baiser.jpg" alt="Le Baiser de Gustav Klimt"></div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere dolores debitis dolorem in consequatur?</p>
+            <div class="btn-container">
+                <div><button class="btn-secondary">Cacher</button></div>
+                <div><button class="btn-primary">Acheter</button></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

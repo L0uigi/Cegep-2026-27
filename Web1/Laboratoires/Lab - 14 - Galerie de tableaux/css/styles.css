@@ -1,0 +1,58 @@
+:root {
+	--card-size: 300px; /* Taille par défaut que doit avoir les div.card. Cette variable est modifié lorsque l'usager clique sur l'un des boutons en haut de la page */
+    /* Ajoutez ces 3 variables : bg-color, text-color, card-bg-color pour le mode clair, puis placez-les dans les bons sélecteurs CSS */	
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    &.dark {
+        /* Modifiez les 3 variables que ce soit un mode sombre  */
+    }
+}
+
+header {
+    margin-bottom:10px;
+    padding-bottom:10px;
+    text-align: center;
+
+    div {
+        display:flex;
+        gap: 10px;
+        justify-content: center;
+    }
+}
+
+main {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+
+    .img-container {
+        text-align: center;
+
+        img {
+            max-width: 100%;
+        }
+    }
+
+    .btn-container {
+        display: flex;
+        justify-content: space-between;
+    }
+}

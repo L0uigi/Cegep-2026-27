@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lire votre avenir</title>
+        <script defer src="js/oracle.js"></script>
+        <link rel="stylesheet" href="css/global.css">
+    </head>
+    <body>
+        <video autoplay muted loop id="background-video" >
+            <source src="videos/stars.mp4" type="video/mp4">
+        </video>
+        <div class="chat-container">
+            <header>
+                <h1>Oracle</h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="javascript:void(0)">Comment ça fonctionne</a></li>
+                        <li><a href="javascript:void(0)">Paramètres</a></li>
+                        <li><a href="index.html">Déconnexion</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <div>
+                <aside>
+                    <a href="oracle.html">Nouvelle séance</a>
+                    <a href="javascript:void(0)">Historique</a>
+                    <a href="index.html">Déconnexion</a>
+                </aside>
+                <main>
+                    <div id="chat-box"></div>
+                    <div id="form-box">
+                        <form id="chat-form" action="">
+                            <input type="text" placeholder="Écrivez votre message...">
+                            <button type="submit">Envoyer</button>
+                        </form>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </body>
+</html>
