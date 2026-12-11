@@ -1,39 +1,39 @@
 package bison;
 
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import java.time.YearMonth;
 
-import static org.junit.Assert.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class BisonTest {
 
     private Bison b;
 
-    @org.junit.jupiter.api.BeforeEach
+    @BeforeEach
     void setUp() {
         b = new Bison("Bill le beau bison", 700, YearMonth.of(2026, 1));
 
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
     void pesee() {
         b.pesee(725, YearMonth.of(2026, 11));
         assertEquals("2026-11 : 725.0 kg", b.getHistoriquePoids());
         assertEquals(725, b.getPoidsKg());
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
     void ageEnMois() {
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
     void estUnBebe() {
         assertTrue(b.estUnBebe());
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
     void testEstUnBebe() {
         assertFalse(b.estUnBebe(YearMonth.of(2028,11)));
     }
